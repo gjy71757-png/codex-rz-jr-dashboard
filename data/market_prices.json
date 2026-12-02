@@ -1,45 +1,45 @@
 {
-  "generated_at": "2026-12-02T06:31:37+00:00",
+  "generated_at": "2026-12-02T17:55:57+00:00",
   "status": {
-    "last_run_at": "2026-12-02T06:31:35+00:00",
+    "last_run_at": "2026-12-02T17:55:56+00:00",
     "provider": "yahoo_chart",
-    "group": "evening_asia",
-    "ok_count": 6,
+    "group": "morning_global",
+    "ok_count": 2,
     "error_count": 0,
     "errors": []
   },
   "markets": [
     {
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "symbol": "^GSPC",
       "name": "标普500",
       "market": "美国",
       "type": "index",
       "role": "global_reference",
-      "close": "7344.72998",
-      "previous_close": "7297.490234",
-      "change": "47.239746",
-      "change_pct": "0.647342",
+      "close": "7420.970215",
+      "previous_close": "7404.200195",
+      "change": "16.77002",
+      "change_pct": "0.226493",
       "currency": "USD",
       "provider": "yahoo_chart",
-      "updated_at": "2026-12-01T11:19:17+00:00",
+      "updated_at": "2026-12-02T17:55:56+00:00",
       "status": "ok",
       "error": ""
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "symbol": "^IXIC",
       "name": "纳斯达克综合指数",
       "market": "美国",
       "type": "index",
       "role": "global_reference",
-      "close": "24479.210938",
-      "previous_close": "24129.5",
-      "change": "349.710938",
-      "change_pct": "1.449309",
+      "close": "24744.679688",
+      "previous_close": "24800.050781",
+      "change": "-55.371094",
+      "change_pct": "-0.22327",
       "currency": "USD",
       "provider": "yahoo_chart",
-      "updated_at": "2026-12-01T11:19:17+00:00",
+      "updated_at": "2026-12-02T17:55:56+00:00",
       "status": "ok",
       "error": ""
     },
@@ -147,7 +147,7 @@
     }
   ],
   "freshness": {
-    "latest_update": "2026-12-02T06:31:35+00:00",
+    "latest_update": "2026-12-02T17:55:56+00:00",
     "latest_market_date": "2026-12-02"
   }
 }
