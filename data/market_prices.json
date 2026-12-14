@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-13T09:50:10+00:00",
+  "generated_at": "2026-12-14T00:31:22+00:00",
   "status": {
-    "last_run_at": "2026-12-13T09:50:09+00:00",
+    "last_run_at": "2026-12-14T00:31:20+00:00",
     "provider": "yahoo_chart",
-    "group": "morning_global",
-    "ok_count": 2,
+    "group": "evening_asia",
+    "ok_count": 6,
     "error_count": 0,
     "errors": []
   },
@@ -56,7 +56,7 @@
       "change_pct": "-0.646373",
       "currency": "CNY",
       "provider": "yahoo_chart",
-      "updated_at": "2026-12-13T00:52:12+00:00",
+      "updated_at": "2026-12-14T00:31:20+00:00",
       "status": "ok",
       "error": ""
     },
@@ -73,7 +73,7 @@
       "change_pct": "-1.025829",
       "currency": "CNY",
       "provider": "yahoo_chart",
-      "updated_at": "2026-12-13T00:52:12+00:00",
+      "updated_at": "2026-12-14T00:31:20+00:00",
       "status": "ok",
       "error": ""
     },
@@ -85,46 +85,46 @@
       "type": "index",
       "role": "domestic_reference",
       "close": "2316.95752",
-      "previous_close": "2339.3086",
-      "change": "-22.35108",
-      "change_pct": "-0.955457",
+      "previous_close": "2339.31",
+      "change": "-22.35248",
+      "change_pct": "-0.955516",
       "currency": "CNY",
       "provider": "yahoo_chart",
-      "updated_at": "2026-12-13T00:52:12+00:00",
+      "updated_at": "2026-12-14T00:31:20+00:00",
       "status": "ok",
       "error": ""
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "symbol": "^KS11",
       "name": "韩国综合指数",
       "market": "韩国",
       "type": "index",
       "role": "global_reference",
-      "close": "5064.319824",
-      "previous_close": "5351.089844",
-      "change": "-286.77002",
-      "change_pct": "-5.359096",
+      "close": "5176.649902",
+      "previous_close": "5064.319824",
+      "change": "112.330078",
+      "change_pct": "2.218068",
       "currency": "KRW",
       "provider": "yahoo_chart",
-      "updated_at": "2026-12-13T00:52:12+00:00",
+      "updated_at": "2026-12-14T00:31:20+00:00",
       "status": "ok",
       "error": ""
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "symbol": "^N225",
       "name": "日经225",
       "market": "日本",
       "type": "index",
       "role": "global_reference",
-      "close": "57564.609375",
-      "previous_close": "59814.039062",
-      "change": "-2249.429688",
-      "change_pct": "-3.760705",
+      "close": "58810.761719",
+      "previous_close": "57564.609375",
+      "change": "1246.152344",
+      "change_pct": "2.164789",
       "currency": "JPY",
       "provider": "yahoo_chart",
-      "updated_at": "2026-12-13T00:52:12+00:00",
+      "updated_at": "2026-12-14T00:31:20+00:00",
       "status": "ok",
       "error": ""
     },
@@ -141,13 +141,13 @@
       "change_pct": "-5.313076",
       "currency": "TWD",
       "provider": "yahoo_chart",
-      "updated_at": "2026-12-13T00:52:12+00:00",
+      "updated_at": "2026-12-14T00:31:20+00:00",
       "status": "ok",
       "error": ""
     }
   ],
   "freshness": {
-    "latest_update": "2026-12-13T09:50:09+00:00",
-    "latest_market_date": "2026-12-11"
+    "latest_update": "2026-12-14T00:31:20+00:00",
+    "latest_market_date": "2026-12-14"
   }
 }
