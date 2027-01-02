@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-01T17:05:55+00:00",
+  "generated_at": "2027-01-02T02:58:50+00:00",
   "status": {
-    "last_run_at": "2027-01-01T17:05:53+00:00",
+    "last_run_at": "2027-01-02T02:58:49+00:00",
     "provider": "yahoo_chart",
-    "group": "evening_asia",
-    "ok_count": 6,
+    "group": "morning_global",
+    "ok_count": 2,
     "error_count": 0,
     "errors": []
   },
@@ -22,7 +22,7 @@
       "change_pct": "-0.897915",
       "currency": "USD",
       "provider": "yahoo_chart",
-      "updated_at": "2027-01-01T03:23:03+00:00",
+      "updated_at": "2027-01-02T02:58:49+00:00",
       "status": "ok",
       "error": ""
     },
@@ -33,13 +33,13 @@
       "market": "美国",
       "type": "index",
       "role": "global_reference",
-      "close": "24493.167969",
+      "close": "24493.169922",
       "previous_close": "24729.820312",
-      "change": "-236.652344",
-      "change_pct": "-0.956951",
+      "change": "-236.650391",
+      "change_pct": "-0.956943",
       "currency": "USD",
       "provider": "yahoo_chart",
-      "updated_at": "2027-01-01T03:23:03+00:00",
+      "updated_at": "2027-01-02T02:58:49+00:00",
       "status": "ok",
       "error": ""
     },
@@ -147,7 +147,7 @@
     }
   ],
   "freshness": {
-    "latest_update": "2027-01-01T17:05:53+00:00",
+    "latest_update": "2027-01-02T02:58:49+00:00",
     "latest_market_date": "2026-12-31"
   }
 }
